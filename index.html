@@ -36,8 +36,11 @@
   --display-tracking-xl: -0.026em;
 }
 /* o logo da empresa (PNG gerado do SVG original) */
-.nav__logo img { height: 44px; padding: 3px 8px; box-sizing: content-box; background: #f1ead6; border-radius: 8px; }
-@media (max-width: 639px) { .nav__logo img { height: 30px; padding: 2px 6px; } }
+/* o logo direto no fundo escuro, maior, com um contorno claro bem fino para destacar do verde */
+@media (min-width: 1024px) { :root { --nav: 96px; } }
+.nav__logo img { height: 72px; width: auto; filter: drop-shadow(0 0 1px rgb(241 234 214 / .55)) drop-shadow(0 2px 10px rgb(0 0 0 / .35)); }
+@media (max-width: 1023px) { .nav__logo img { height: 52px; } }
+@media (max-width: 639px) { .nav__logo img { height: 42px; } }
 html { color-scheme: dark; }
 ::selection { background: var(--accent); color: var(--accent-ink); }
 /* um fio dourado nas fotos, como na direção "campo escuro" */
@@ -135,7 +138,7 @@ html { color-scheme: dark; }
       <div class="nav__item"><a class="nav__link" href="#contatos">Contatos</a></div>
       <div class="nav__item"><a class="nav__link" href="#sobre">Sobre</a></div>
     </nav>
-    <a class="nav__logo" href="#top"><img src="assets/img/site/logo.webp" alt="Grão 1000" width="263" height="144"></a>
+    <a class="nav__logo" href="#top"><img src="assets/img/site/logo.webp" alt="Grão 1000" width="640" height="351"></a>
     <div class="nav__actions">
       <a class="nav__link" href="https://grao1000.com.br/painel/">Área restrita</a>
       <a class="btn btn--primary" href="#contatos">Falar com o supervisor</a>
