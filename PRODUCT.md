@@ -16,7 +16,7 @@ Site institucional da Grão 1000, empresa de classificação de grãos (soja, mi
 
 ## Positioning
 
-Classificadores em campo em 11 estados e no Paraguai, com um supervisor regional por região que o contratante chama direto, e laudo e registro de cada amostra. Desde 2010, matriz em Cascavel (PR).
+Classificadores em campo em 11 estados, com um supervisor regional por região que o contratante chama direto, e laudo e registro de cada amostra. Desde 2010, matriz em Cascavel (PR).
 
 ## Operating Context
 
