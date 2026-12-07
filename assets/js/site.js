@@ -17,7 +17,7 @@ if (mapa) {
     t.setAttribute('class', 'uf-rotulo');
     t.setAttribute('aria-hidden', 'true');
     t.textContent = p.dataset.uf;
-    mapa.insertBefore(t, mapa.querySelector('.ct-py'));
+    mapa.appendChild(t);
     rotulos.set(p, t);
   });
   const acompanhar = () => rotulos.forEach((t, p) => {

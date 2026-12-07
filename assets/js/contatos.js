@@ -20,7 +20,6 @@ const COPIA = [
   ['MT3 - QUERENCIA', 'MARCOS MURILO', '(66) 99212-6138'],
   ['MT4 - CAMPO NOVO DO PARECIS', 'MARCO AUGUSTO', '(66) 9 9714-3354'],
   ['PARA', 'JADSON SARAVA', '(63) 9 9216-7795'],
-  ['PARAGUAI', 'ANDERSON DO CARMO', '(44) 9 9829-3822'],
   ['PR - PONTA GROSSA E REGIÃO', 'MICHAEL RIBAS', '(42) 9 9834-4303'],
   ['PR - CASCAVEL', 'ANDERSON DO CARMO', '(44) 9 9829-3822'],
   ['PR - LONDRINA', 'MICHAEL GONÇALVES', '(43) 9 9182-6733'],
@@ -79,7 +78,7 @@ function agrupar(linhas) {
   const grupos = new Map();
   for (const l of linhas) {
     const uf = ufDaRegional(l.regional);
-    if (!uf || !l.supervisor || !l.contato) continue;
+    if (!uf || uf === 'PY' || !l.supervisor || !l.contato) continue; // o site não mostra o Paraguai
     if (!grupos.has(uf)) grupos.set(uf, []);
     grupos.get(uf).push({ nome: titulo(l.supervisor), regiao: rotuloRegional(l.regional, uf), tel: telefone(l.contato), ordem: Number(l.ordem) || 0 });
   }

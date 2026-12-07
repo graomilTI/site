@@ -207,7 +207,7 @@ Plano. Não há `box-shadow` de elevação em lugar nenhum. A profundidade vem d
 
 ## Shapes
 
-Cantos quase retos: 4px em botões, ficha e fotos; 3px nos chips; 2px nas amostras da chave do mapa. Círculos só para o que é marco ou ação pontual: marcos numerados das paradas, botão de WhatsApp, ícones sociais, e o Paraguai como círculo no mapa. Linhas são o vocabulário de forma: pontilhado de 2px (`divisa`) entre nome e valor, tracejado de 3px (`rodovia`) para a rota, fio de 1px entre linhas.
+Cantos quase retos: 4px em botões, ficha e fotos; 3px nos chips; 2px nas amostras da chave do mapa. Círculos só para o que é marco ou ação pontual: marcos numerados das paradas, botão de WhatsApp, ícones sociais. Linhas são o vocabulário de forma: pontilhado de 2px (`divisa`) entre nome e valor, tracejado de 3px (`rodovia`) para a rota, fio de 1px entre linhas.
 
 ## Components
 
@@ -240,7 +240,7 @@ Sólidos e diretos, como placa.
 - Links de texto no corpo e no rodapé (`.link`): `campo-escuro`, 650, sublinhado de 1,5px que recolhe para a direita no hover.
 
 ### Mapa das Regionais (assinatura)
-SVG do Brasil com estados em `terra` separados por traço `papel`; atendidos em `campo-claro` (hover `campo-hover`), escolhido em `rodovia`; transição de preenchimento de 0,45s. Siglas condensadas no centro de cada estado grande: cinza nos sem atendimento, `campo-escuro` nos atendidos, `tinta` no escolhido. Paraguai como círculo com sigla. Rosa dos ventos no canto superior direito no desktop e chave de cores abaixo.
+SVG do Brasil com estados em `terra` separados por traço `papel`; atendidos em `campo-claro` (hover `campo-hover`), escolhido em `rodovia`; transição de preenchimento de 0,45s. Siglas condensadas no centro de cada estado grande: cinza nos sem atendimento, `campo-escuro` nos atendidos, `tinta` no escolhido. Rosa dos ventos no canto superior direito no desktop e chave de cores abaixo.
 
 ### Índice de serviços
 Lista com borda superior de tinta e fios `divisa`; cada item tem título, pontilhado e etiqueta condensada (`campo-escuro`). O item ativo ganha marca-texto amarelo no título e troca a foto ao lado (fade de 0,5s), por ponteiro, clique ou teclado.
