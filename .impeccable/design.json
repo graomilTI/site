@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-07T00:00:00-03:00",
+  "title": "Design System: Grão 1000",
+  "extensions": {
+    "colorMeta": {
+      "campo": { "role": "primary", "displayName": "Verde do Campo", "canonical": "#0b7a3b", "tonalRamp": ["#052a14", "#075c2c", "#0b7a3b", "#2f9457", "#5fae7c", "#8fc39e", "#b9dbc2", "#e3f1e6"] },
+      "campo-escuro": { "role": "primary", "displayName": "Verde do Campo Escuro", "canonical": "#075c2c", "tonalRamp": ["#03200f", "#05391b", "#075c2c", "#2a7547", "#548f68", "#80ab8d", "#b0cbb7", "#e2ece4"] },
+      "rodovia": { "role": "secondary", "displayName": "Amarelo de Rodovia", "canonical": "#e0b028", "tonalRamp": ["#3d2f08", "#6b5210", "#9e7a19", "#c99d22", "#e0b028", "#ebc85f", "#f3dd9b", "#fbf3d8"] },
+      "campo-claro": { "role": "tertiary", "displayName": "Verde Lavoura Claro", "canonical": "#b9dbc2", "tonalRamp": ["#1e3325", "#3b5c45", "#5f8569", "#8fc39e", "#a6cfb1", "#b9dbc2", "#d4e9d9", "#eef6f0"] },
+      "campo-hover": { "role": "tertiary", "displayName": "Verde Lavoura Médio", "canonical": "#8fc39e", "tonalRamp": ["#1a3122", "#335a3f", "#53835f", "#74a882", "#8fc39e", "#acd3b6", "#cbe4d1", "#ebf5ee"] },
+      "papel": { "role": "neutral", "displayName": "Papel de Mapa", "canonical": "#fbfbf8", "tonalRamp": ["#262724", "#4a4b46", "#76776f", "#a3a49c", "#c9cac2", "#e4e5de", "#f3f3ee", "#fbfbf8"] },
+      "branco": { "role": "neutral", "displayName": "Branco", "canonical": "#ffffff", "tonalRamp": ["#262626", "#4a4a4a", "#777777", "#a3a3a3", "#c9c9c9", "#e4e4e4", "#f4f4f4", "#ffffff"] },
+      "tinta": { "role": "neutral", "displayName": "Tinta de Estrada", "canonical": "#1f2a24", "tonalRamp": ["#1f2a24", "#34413a", "#4b5a50", "#66736a", "#8a958d", "#b1bab3", "#d8ded9", "#f1f4f1"] },
+      "tinta-2": { "role": "neutral", "displayName": "Tinta Secundária", "canonical": "#4b5a50", "tonalRamp": ["#1f2a24", "#34413a", "#4b5a50", "#66736a", "#8a958d", "#b1bab3", "#d8ded9", "#f1f4f1"] },
+      "terra": { "role": "neutral", "displayName": "Terra", "canonical": "#eceee7", "tonalRamp": ["#2a2c26", "#4e5148", "#787b70", "#a3a69a", "#c8cbbf", "#dfe1d8", "#eceee7", "#f8f9f5"] },
+      "divisa": { "role": "neutral", "displayName": "Divisa", "canonical": "#c9d8cc", "tonalRamp": ["#253028", "#45574a", "#6b806f", "#97ab9b", "#b2c4b6", "#c9d8cc", "#dde7df", "#f2f6f3"] },
+      "fio": { "role": "neutral", "displayName": "Fio", "canonical": "#dde5de", "tonalRamp": ["#272d28", "#49544b", "#728074", "#9eaaa0", "#c2ccc3", "#dde5de", "#ebf0ec", "#f7f9f7"] }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display", "purpose": "Só o título do mapa na primeira tela." },
+      "headline": { "displayName": "Headline", "purpose": "Título de cada seção, coluna esquerda do cabeçalho 5/7." },
+      "title": { "displayName": "Title", "purpose": "Nome do estado na ficha, itens do índice, paradas." },
+      "lead": { "displayName": "Lead", "purpose": "Linha de apoio em tinta-2, até 36em." },
+      "body": { "displayName": "Body", "purpose": "Texto corrido." },
+      "label": { "displayName": "Rótulo de legenda", "purpose": "Caixa alta condensada só para rótulo de legenda, etiqueta de índice e siglas do mapa." },
+      "numeral": { "displayName": "Numeral", "purpose": "Telefones e números de parada, tabulares." }
+    },
+    "shadows": [
+      { "name": "chip-pressionado", "value": "inset 0 0 0 1.5px var(--tinta)", "purpose": "Anel interno que dobra a borda do chip escolhido; traço, não elevação." },
+      { "name": "marca-texto", "value": "inset 0 -.32em 0 rgb(224 176 40 / .55)", "purpose": "Realce amarelo sob título ativo do índice (-.28em no destaque do Sobre)." }
+    ],
+    "motion": [
+      { "name": "ease", "value": "cubic-bezier(.16, 1, .3, 1)", "purpose": "Curva única de todas as transições e entradas." },
+      { "name": "entra", "value": "550ms ease, atraso de 50ms por linha, de translateX(-10px) e opacidade .2", "purpose": "Linhas da ficha entrando em sequência ao trocar o estado." },
+      { "name": "mapa-preenche", "value": "fill 450ms ease", "purpose": "Estado acendendo no mapa." },
+      { "name": "foto-troca", "value": "opacity 500ms ease", "purpose": "Foto do serviço ativo no índice." },
+      { "name": "reduzido", "value": "prefers-reduced-motion: sem animação nem transição", "purpose": "Respeito obrigatório." }
+    ],
+    "breakpoints": [
+      { "name": "tablet", "value": "1023px" },
+      { "name": "topo-compacto", "value": "760px" },
+      { "name": "celular", "value": "639px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Botão primário",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Ação única de uma seção, em verde do campo.",
+      "html": "<a class=\"ds-btn\" href=\"#\">Enviar currículo por e-mail</a>",
+      "css": ".ds-btn { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 22px; border: 1.5px solid #0b7a3b; background: #0b7a3b; color: #fff; font: 700 1.0625rem/1.6 Archivo, system-ui, sans-serif; text-decoration: none; border-radius: 4px; transition: background-color .2s, border-color .2s, transform .15s cubic-bezier(.16,1,.3,1); } .ds-btn:hover { background: #075c2c; border-color: #075c2c; } .ds-btn:active { transform: translateY(1px); } .ds-btn:focus-visible { outline: 2.5px solid #0b7a3b; outline-offset: 3px; }"
+    },
+    {
+      "name": "Botão de linha",
+      "kind": "button",
+      "refersTo": "button-linha",
+      "description": "Ação secundária (Área restrita): borda de tinta que inverte no hover.",
+      "html": "<a class=\"ds-btn-linha\" href=\"#\">Área restrita</a>",
+      "css": ".ds-btn-linha { display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; border: 1.5px solid #1f2a24; background: transparent; color: #1f2a24; font: 700 1.0625rem/1.6 Archivo, system-ui, sans-serif; text-decoration: none; border-radius: 4px; transition: background-color .2s, color .2s; } .ds-btn-linha:hover { background: #1f2a24; color: #fbfbf8; } .ds-btn-linha:focus-visible { outline: 2.5px solid #0b7a3b; outline-offset: 3px; }"
+    },
+    {
+      "name": "Chips de estado",
+      "kind": "chip",
+      "refersTo": "chip-estado",
+      "description": "Sigla do estado atendido; o escolhido fica amarelo com anel completo de tinta.",
+      "html": "<div class=\"ds-chips\"><button class=\"ds-chip\" aria-pressed=\"false\">MT</button><button class=\"ds-chip\" aria-pressed=\"true\">PR</button><button class=\"ds-chip\" aria-pressed=\"false\">RS</button></div>",
+      "css": ".ds-chips { display: flex; gap: 6px; } .ds-chip { min-width: 48px; height: 44px; padding: 0 10px; border: 1.5px solid #1f2a24; border-radius: 3px; background: #fff; color: #1f2a24; font: 750 1.0625rem Archivo, system-ui, sans-serif; font-stretch: 90%; letter-spacing: .02em; cursor: pointer; transition: background-color .2s; } .ds-chip:hover { background: #b9dbc2; } .ds-chip[aria-pressed=\"true\"] { background: #e0b028; box-shadow: inset 0 0 0 1.5px #1f2a24; } .ds-chip:focus-visible { outline: 2.5px solid #0b7a3b; outline-offset: 3px; }"
+    },
+    {
+      "name": "Ficha de legenda",
+      "kind": "card",
+      "refersTo": "ficha",
+      "description": "Legenda do estado escolhido: supervisores com pontilhado até o telefone e botão de WhatsApp.",
+      "html": "<div class=\"ds-ficha\"><div class=\"ds-ficha__corpo\"><h3>Paraná</h3><ul><li><span class=\"ds-nome\">Supervisor regional<small>Região atendida</small></span><span class=\"ds-acoes\"><a class=\"ds-tel\" href=\"#\">(45) 99834-1000</a><a class=\"ds-zap\" href=\"#\" aria-label=\"WhatsApp\"><svg width=\"22\" height=\"22\" viewBox=\"0 0 24 24\" fill=\"#0b7a3b\"><path d=\"M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.4-.9-2.8-1.2-4.6-4.1-4.8-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.6 2.1 1.1 1 2.1 1.3 2.4 1.4.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.1.1.7-.1 1.2Z\"/></svg></a></span></li></ul></div><p class=\"ds-ficha__pe\"><span>Sem supervisor perto?</span><a href=\"#\">Falar com a matriz</a></p></div>",
+      "css": ".ds-ficha { background: #fff; border: 1.5px solid #1f2a24; border-radius: 4px; font: 400 1.0625rem/1.6 Archivo, system-ui, sans-serif; color: #1f2a24; max-width: 460px; } .ds-ficha__corpo { padding: 20px 22px 8px; } .ds-ficha h3 { margin: 0 0 6px; font-size: 1.6rem; font-weight: 800; letter-spacing: -.01em; } .ds-ficha ul { list-style: none; margin: 0; padding: 0; } .ds-ficha li { display: grid; grid-template-columns: minmax(0,1fr) auto; align-items: center; gap: 4px 14px; padding: 14px 0; border-top: 1px solid #dde5de; } .ds-nome { display: grid; grid-template-columns: auto minmax(24px,1fr); column-gap: 12px; align-items: baseline; font-weight: 700; } .ds-nome small { grid-column: 1; grid-row: 2; font-weight: 400; font-size: .9375rem; color: #4b5a50; } .ds-nome::after { content: ''; grid-column: 2; grid-row: 1; align-self: end; margin-bottom: .35em; border-bottom: 2px dotted #c9d8cc; } .ds-acoes { display: flex; align-items: center; gap: 10px; } .ds-tel { color: #075c2c; font-weight: 750; font-variant-numeric: tabular-nums; text-decoration: none; min-height: 44px; display: inline-flex; align-items: center; } .ds-tel:hover { text-decoration: underline; } .ds-zap { display: inline-grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; background: #e3f1e6; border: 1.5px solid #0b7a3b; transition: background-color .2s, transform .2s; } .ds-zap:hover { background: #b9dbc2; } .ds-zap:active { transform: scale(.94); } .ds-ficha__pe { display: flex; justify-content: space-between; gap: 8px 16px; margin: 0; padding: 14px 22px; border-top: 1.5px solid #1f2a24; background: #fbfbf8; border-radius: 0 0 4px 4px; font-size: .9375rem; color: #4b5a50; } .ds-ficha__pe a { color: #075c2c; font-weight: 650; }"
+    },
+    {
+      "name": "Menu do topo",
+      "kind": "nav",
+      "refersTo": "nav",
+      "description": "Links em 600 com barra amarela de 3px que cresce no hover.",
+      "html": "<nav class=\"ds-nav\"><a href=\"#\">Serviços</a><a href=\"#\">Etapas</a><a href=\"#\">Sobre</a><a href=\"#\">Trabalhe conosco</a></nav>",
+      "css": ".ds-nav { display: flex; gap: 32px; font: 600 1.0625rem Archivo, system-ui, sans-serif; background: #fbfbf8; padding: 8px 0; } .ds-nav a { color: #1f2a24; text-decoration: none; padding: 10px 0; background: linear-gradient(#e0b028, #e0b028) 0 calc(100% - 4px) / 0 3px no-repeat; transition: background-size .3s cubic-bezier(.16,1,.3,1); } .ds-nav a:hover { background-size: 100% 3px; } .ds-nav a:focus-visible { outline: 2.5px solid #0b7a3b; outline-offset: 3px; }"
+    },
+    {
+      "name": "Índice de serviços",
+      "kind": "custom",
+      "refersTo": "indice",
+      "description": "Linha de índice de guia: título, pontilhado e etiqueta condensada; o ativo ganha marca-texto amarelo.",
+      "html": "<ul class=\"ds-indice\"><li class=\"on\"><span class=\"ds-linha\"><h3>Classificação de grãos</h3><span class=\"ds-onde\">Recebimento e embarque</span></span></li><li tabindex=\"0\"><span class=\"ds-linha\"><h3>Controle de qualidade</h3><span class=\"ds-onde\">Na unidade</span></span></li></ul>",
+      "css": ".ds-indice { list-style: none; margin: 0; padding: 0; border-top: 1.5px solid #1f2a24; font-family: Archivo, system-ui, sans-serif; color: #1f2a24; } .ds-indice li { padding: 22px 0; border-bottom: 1px solid #c9d8cc; cursor: pointer; } .ds-linha { display: flex; align-items: baseline; gap: 12px; } .ds-linha h3 { margin: 0; flex: none; font-size: 1.5rem; font-weight: 750; letter-spacing: -.01em; } .ds-linha::after { content: ''; flex: 1; border-bottom: 2px dotted #c9d8cc; transform: translateY(-.3em); } .ds-onde { order: 2; flex: none; font-stretch: 80%; font-weight: 700; font-size: .875rem; letter-spacing: .05em; text-transform: uppercase; color: #075c2c; } .ds-indice li.on h3, .ds-indice li:hover h3 { box-shadow: inset 0 -.32em 0 rgb(224 176 40 / .55); } .ds-indice li:focus-visible { outline: 2px solid #0b7a3b; outline-offset: 4px; }"
+    },
+    {
+      "name": "Rota das etapas",
+      "kind": "custom",
+      "refersTo": "marco-parada",
+      "description": "Marcos numerados ligados por tracejado amarelo de rodovia.",
+      "html": "<ol class=\"ds-rota\"><li><span>1</span>Coleta</li><li><span>2</span>Análise</li><li><span>3</span>Laudo</li></ol>",
+      "css": ".ds-rota { position: relative; display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; list-style: none; margin: 0; padding: 0; font: 750 1.125rem Archivo, system-ui, sans-serif; color: #1f2a24; } .ds-rota::before { content: ''; position: absolute; left: 22px; right: calc((100% - 48px) / 3 - 22px); top: 21px; border-top: 3px dashed #e0b028; } .ds-rota li { position: relative; display: grid; gap: 14px; } .ds-rota span { position: relative; z-index: 1; display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; background: #fff; border: 2px solid #1f2a24; font-weight: 800; font-variant-numeric: tabular-nums; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "O Mapa das Regionais",
+    "overview": "O site é um guia rodoviário. A primeira tela é o mapa do Brasil, e o caminho até o supervisor da região é o centro de tudo: escolher o estado acende o estado em amarelo de rodovia no mapa e troca a legenda, com nome, região, telefone e WhatsApp entrando em sequência. Tudo o mais segue a gramática de um guia impresso: caixas de borda fina como legendas de mapa, índices com pontilhado ligando o nome ao valor, rótulos condensados em caixa alta, numerais tabulares e uma rota tracejada ligando as paradas.\n\nO papel é claro e quente (papel de mapa), a tinta é um grafite esverdeado, o verde do campo marca o que a empresa atende e o que se pode fazer, e o amarelo de rodovia é raro: só o estado escolhido e os poucos realces de marca-texto. A densidade é a de um guia: linhas de informação bem espaçadas, seções largas com respiro, nenhuma decoração que não diga onde algo fica.\n\nO logo é intocável e sempre aparece inteiro sobre fundo claro (papel no topo, branco no rodapé). Recusas confirmadas pela direção: foto de lavoura com título por cima no topo, fileira de cartões de serviço, cartões arredondados com sombra.",
+    "keyCharacteristics": [
+      "Mapa como primeira tela e como navegação principal (estado → supervisor).",
+      "Papel claro, tinta grafite-verde, verde do campo para ação e atendimento, amarelo de rodovia só para o escolhido.",
+      "Archivo variável: condensado nos rótulos de legenda e no mapa, largura normal no texto.",
+      "Bordas finas de tinta (1,5px) no lugar de sombras; plano por padrão.",
+      "Pontilhado de índice, rota tracejada, numerais tabulares."
+    ],
+    "rules": [
+      { "name": "The Rodovia Rule", "body": "O amarelo de rodovia marca só o que foi escolhido, o caminho (rota) e realces pontuais de texto. Nunca é fundo de seção, nunca é botão, nunca preenche mais que um estado por vez.", "section": "colors" },
+      { "name": "The Campo Means Served Rule", "body": "No mapa, verde claro quer dizer \"tem supervisor\"; terra quer dizer \"sem atendimento\". Não usar o verde do campo como decoração em área que não signifique atendimento ou ação.", "section": "colors" },
+      { "name": "The Legend Label Rule", "body": "Texto em caixa alta só aparece condensado, em 0.875rem e 700, como rótulo de legenda ou etiqueta de índice que nomeia algo ao lado; nunca como sobretítulo acima de um título de seção.", "section": "typography" },
+      { "name": "The Tabular Numbers Rule", "body": "Telefones, números de parada e contagens usam numerais tabulares.", "section": "typography" },
+      { "name": "The Ink Border Rule", "body": "Uma caixa se destaca com borda de tinta de 1,5px sobre branco, nunca com sombra projetada.", "section": "elevation" }
+    ],
+    "dos": [
+      "**Do** usar o amarelo de rodovia só para o estado escolhido, a rota e o marca-texto.",
+      "**Do** destacar caixas com borda de tinta de 1,5px sobre branco.",
+      "**Do** ligar rótulo e valor com pontilhado de 2px `divisa` quando a linha é de índice ou legenda.",
+      "**Do** usar numerais tabulares em telefones e números.",
+      "**Do** manter o logo inteiro, sem recolorir nem recortar, sempre sobre `papel` ou `branco`.",
+      "**Do** manter alvos de toque com 44px ou mais.",
+      "**Do** respeitar `prefers-reduced-motion`: sem animação nem transição."
+    ],
+    "donts": [
+      "**Don't** usar cartões arredondados com sombra projetada.",
+      "**Don't** abrir com foto de lavoura com título por cima nem enfileirar cartões de serviço.",
+      "**Don't** pôr sobretítulo em caixa alta acima de título de seção; caixa alta condensada é só rótulo de legenda.",
+      "**Don't** usar o verde do campo em área que não signifique atendimento ou ação.",
+      "**Don't** colocar o logo sobre foto ou fundo escuro."
+    ]
+  }
+}
